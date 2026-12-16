@@ -50,7 +50,7 @@ The warning appears because the installer is not digitally signed. Only download
 
 ## Privacy
 
-Your videos and clips stay on your computer. To see how many people use it, the app sends three things: a random installation ID, the app version and the number of clips cut. You can turn this off with the checkbox at the very bottom of the app. The app also checks GitHub for a new version when it starts.
+Your videos and clips stay on your computer. To see how many people use it, the app sends three things: a random installation ID, the app version and the number of clips cut. You can turn this off with the checkbox at the very bottom of the app. The app also checks GitHub for a new version of SnipKoi. Once a day it checks for a newer version of yt-dlp, its video download tool, and updates it automatically.
 
 If you set up your own AI service, the content needed for the analysis (such as subtitles) is sent to the service you chose.
 

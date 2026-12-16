@@ -50,7 +50,7 @@ Bu uyarı, kurulum dosyası dijital olarak imzalı olmadığı için çıkar. Do
 
 ## Gizlilik
 
-Videoların ve kliplerin bilgisayarında kalır. Kaç kişinin kullandığını görebilmek için uygulama şu üç bilgiyi gönderir: rastgele bir kurulum numarası, uygulama sürümü ve kesilen klip sayısı. Bunu uygulamanın en altındaki kutudan kapatabilirsin. Uygulama açılışta yeni sürüm var mı diye GitHub'a da bakar.
+Videoların ve kliplerin bilgisayarında kalır. Kaç kişinin kullandığını görebilmek için uygulama şu üç bilgiyi gönderir: rastgele bir kurulum numarası, uygulama sürümü ve kesilen klip sayısı. Bunu uygulamanın en altındaki kutudan kapatabilirsin. Uygulama yeni SnipKoi sürümü var mı diye GitHub'a da bakar. Video indirme aracı yt-dlp'yi de günde bir kez GitHub'dan kontrol eder, yenisi varsa kendiliğinden günceller.
 
 Kendi yapay zeka servisini ayarlarsan analiz için gereken içerik (ör. altyazı) seçtiğin servise gönderilir.
 
