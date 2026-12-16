@@ -1,5 +1,7 @@
 <div align="center">
 
+**Türkçe** · [English](README.en.md)
+
 # SnipKoi
 
 **İki saatlik videodan otuz saniye mi lazım? Kelimeyi yaz, cümleyi seç, klibin hazır.**
