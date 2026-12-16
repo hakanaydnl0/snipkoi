@@ -41,7 +41,9 @@ Kelime araması ve altyazı için videonun altyazısı olmalı. Altyazısı yoks
 
 ## Tanıtım videosu
 
-<a href="https://github.com/hakanaydnl0/snipkoi/blob/main/gorseller/snipkoi-tanitim.mp4"><img src="gorseller/video-kapak.jpg" width="800" alt="SnipKoi tanıtım videosunu izle (42 saniye)"></a>
+<a href="https://github.com/hakanaydnl0/snipkoi/raw/main/gorseller/snipkoi-tanitim.mp4"><img src="gorseller/video-kapak.jpg" width="800" alt="SnipKoi tanıtım videosunu izle (42 saniye)"></a>
+
+Kapağa tıklayınca video bilgisayarına iner (42 saniye, 9 MB).
 
 ## Kurulum
 
