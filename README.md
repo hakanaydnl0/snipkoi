@@ -11,7 +11,7 @@ Videolardan kısa klipler kesen, Windows için ücretsiz masaüstü uygulaması.
 
 ## İndirme
 
-**[SnipKoi_Kurulum.exe dosyasını indir](https://github.com/HakanAyd2047/snipkoi/releases/latest/download/SnipKoi_Kurulum.exe)** (yaklaşık 236 MB) ve çalıştır. Tüm sürümler [Releases](../../releases) sayfasında.
+**[SnipKoi_Kurulum.exe dosyasını indir](https://github.com/hakanaydnl0/snipkoi/releases/latest/download/SnipKoi_Kurulum.exe)** (yaklaşık 236 MB) ve çalıştır. Tüm sürümler [Releases](../../releases) sayfasında.
 
 **Windows uyarısı:** Kurulum dosyası dijital olarak imzalı değil. Windows "bilinmeyen yayıncı" uyarısı gösterebilir. Dosyayı yalnızca bu sayfadan indir.
 
