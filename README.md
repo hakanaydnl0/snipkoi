@@ -39,12 +39,6 @@ Kelime araması ve altyazı için videonun altyazısı olmalı. Altyazısı yoks
 
 <img src="gorseller/dikeye-cevir.jpg" width="560" alt="Dışa aktarma ekranında dikey kadraj ve yüz çerçevesi">
 
-## Tanıtım videosu
-
-<a href="https://github.com/hakanaydnl0/snipkoi/raw/main/gorseller/snipkoi-tanitim.mp4"><img src="gorseller/video-kapak.jpg" width="800" alt="SnipKoi tanıtım videosunu izle (42 saniye)"></a>
-
-Kapağa tıklayınca video bilgisayarına iner (42 saniye, 9 MB).
-
 ## Kurulum
 
 1. [SnipKoi_Kurulum.exe](https://github.com/hakanaydnl0/snipkoi/releases/latest/download/SnipKoi_Kurulum.exe) dosyasını indirip çalıştır.
