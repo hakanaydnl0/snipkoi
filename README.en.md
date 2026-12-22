@@ -44,7 +44,11 @@ Word search, subtitles and Quick clip need a video that has captions. If there a
 
 <img src="gorseller/select-sentences-en.jpg" width="800" alt="Sentences selected in the transcript, with the clip range">
 
-<img src="gorseller/vertical-en.jpg" width="560" alt="Export screen with a vertical frame around the speaker's face">
+<img src="gorseller/quick-clip-en.jpg" width="560" alt="Quick clip window with the moments it found, their scores and Prepare buttons">
+
+<img src="gorseller/vertical-en.jpg" width="560" alt="Export screen with YouTube Shorts selected: length limit, vertical frame, face frame and the areas the platform covers">
+
+<img src="gorseller/edit-subtitles-en.jpg" width="560" alt="Subtitle preview with editable subtitle lines below it">
 
 ## Installation
 

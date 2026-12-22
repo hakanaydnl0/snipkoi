@@ -44,7 +44,11 @@ Kelime araması, altyazı ve Hızlı klip için videonun altyazısı olmalı. Al
 
 <img src="gorseller/cumle-sec.jpg" width="800" alt="Transkriptte seçilen cümleler ve klip aralığı">
 
-<img src="gorseller/dikeye-cevir.jpg" width="560" alt="Dışa aktarma ekranında dikey kadraj ve yüz çerçevesi">
+<img src="gorseller/hizli-klip.jpg" width="560" alt="Hızlı klip penceresi: bulunan anlar, puanları ve Hazırla düğmeleri">
+
+<img src="gorseller/dikeye-cevir.jpg" width="560" alt="Dışa aktarma ekranında YouTube Shorts seçili: süre sınırı, dikey kadraj, yüz çerçevesi ve platformun kapattığı yerler">
+
+<img src="gorseller/altyazi-duzelt.jpg" width="560" alt="Altyazı önizlemesi ve altında düzeltilebilen altyazı satırları">
 
 ## Kurulum
 
