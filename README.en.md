@@ -22,6 +22,8 @@ Windows · about 236 MB · [All releases](https://github.com/hakanaydnl0/snipkoi
 2. **Find the moment.** Search for a word you remember, then select the sentences you want with your mouse. The start and end of the clip are set for you.
 3. **Cut.** Choose a format and save your clip.
 
+In a hurry? Press **⚡ Quick clip**. SnipKoi finds the best moments and prepares them with vertical framing and subtitles. You just watch and cut.
+
 A built-in guide walks you through your first clip the first time you open the app.
 
 ## What it does
@@ -30,12 +32,15 @@ A built-in guide walks you through your first clip the first time you open the a
 |---|---|
 | **Searches speech** | Skip the rewatching. Type a word and jump to that moment. |
 | **Goes vertical** | Makes 9:16 clips for Reels, Shorts and TikTok. It finds the speaker's face and frames it, and you can move the frame yourself. |
-| **Burns in subtitles** | Your clip comes out with its subtitles in the picture. |
-| **Queues clips** | Pick several clips and cut them one after another. |
+| **Burns in subtitles** | Includes Shorts styles that highlight each word. You can fix a wrong word before you cut. |
+| **Removes silence** | Cuts the pauses out of your clip. |
+| **Fits each platform** | For Shorts, Reels and TikTok, it shows the length limit and the areas the buttons cover, and lets you pick a cover frame. |
+| **Queues clips** | Pick several clips and cut them one after another. You can open and adjust each one first. |
+| **Works from your phone** | Scan a QR code and pick clips on your phone. Your computer does the cutting. |
 | **Saves in different formats** | MP4 and MP3, in landscape, vertical or square. |
-| **Suggests moments** | Optional: add your own AI key and it points out the highlights. |
+| **Suggests moments** | Points out the highlights. Connect your own AI for better suggestions, and see roughly how many tokens it will use. |
 
-Word search and subtitles need a video that has captions. If there are none, you can set the start and end by hand on the timeline.
+Word search, subtitles and Quick clip need a video that has captions. If there are none, you can set the start and end by hand on the timeline. If Whisper is installed on your computer, SnipKoi can also create the captions.
 
 <img src="gorseller/select-sentences-en.jpg" width="800" alt="Sentences selected in the transcript, with the clip range">
 
@@ -48,11 +53,15 @@ Word search and subtitles need a video that has captions. If there are none, you
 
 The warning appears because the installer is not digitally signed. Only download it from this page. To verify your download, compare it with the SHA-256 value in the [release notes](https://github.com/hakanaydnl0/snipkoi/releases/latest).
 
+If you already have SnipKoi, install the new version over it. Your clips and settings are kept. Versions after 1.3.0 can also be installed from inside the app.
+
 ## Privacy
 
 Your videos and clips stay on your computer. To see how many people use it, the app sends three things: a random installation ID, the app version and the number of clips cut. You can turn this off with the checkbox at the very bottom of the app. The app also checks GitHub for a new version of SnipKoi. Once a day it checks for a newer version of yt-dlp, its video download tool, and updates it automatically.
 
-If you set up your own AI service, the content needed for the analysis (such as subtitles) is sent to the service you chose.
+If you connect your own AI service, it only receives the spoken text and the video's title. The one exception is Antigravity (agy), which also watches videos you upload.
+
+Connecting from your phone is off until you turn it on. On the same Wi-Fi, your phone connects directly to your computer. That connection is not encrypted, so only use it on a network you trust. Over the internet, traffic goes through Cloudflare's encrypted tunnel.
 
 ## Responsible use
 
